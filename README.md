@@ -2,6 +2,11 @@
 
 Una plantilla moderna y completa para desarrollar APIs REST con NestJS, TypeScript 6, y CI/CD automatizado.
 
+[![Node.js Version](https://img.shields.io/badge/Node.js-22.x-green.svg)](https://nodejs.org/)
+[![NestJS Version](https://img.shields.io/badge/NestJS-11.x-red.svg)](https://nestjs.com/)
+[![TypeScript Version](https://img.shields.io/badge/TypeScript-6.x-blue.svg)](https://www.typescriptlang.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
 ## 🚀 Características
 
 - **NestJS 11** - Framework moderno para Node.js
